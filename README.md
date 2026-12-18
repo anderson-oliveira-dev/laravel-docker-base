@@ -52,6 +52,15 @@ Antes de começar, certifique‑se de ter instalado em sua máquina:
 git clone git@github.com:anderson-oliveira-dev/laravel-docker-base.git (nome-do-novo-projeto)
 cd laravel-docker-base
 ```
+
+Mude torne a branch do vue como a principal:
+```bash
+git checkout feature/vue
+git merge -s ours main
+git checkout main
+git merge feature/vue
+```
+
 Atenção, se for um projeto novo, remova o vínculo:
 ```bash
 git remote remove origin
